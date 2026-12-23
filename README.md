@@ -29,6 +29,17 @@ Helps small farmers spot crop disease early and plan for weather risks, using a 
 
 `React` `Python` `MobileNetV2` `REST APIs`
 
+### 🤟 [Indian Sign Language Interpreter](https://github.com/rangeshj13/Indian-Sign-Language-Detection)
+
+Turns Indian Sign Language hand signs from a webcam into text, then translates it into an Indian language.
+
+- 🖐️ Real-time recognition of one-hand and two-hand signs using MediaPipe hand landmarks
+- 🧠 PyTorch neural network trained on **29,000+ self-collected samples** covering **A–Z**, "Hello" and space, delete and translate signs
+- 🌐 Translation into Tamil, Hindi, Telugu, Kannada and Malayalam
+- 🎥 Streamlit web app with live WebRTC video, built to form sentences sign by sign
+
+`Python` `PyTorch` `MediaPipe` `OpenCV` `Streamlit` `WebRTC`
+
 ### 📈 [LeetCode Discipline Tracker](https://github.com/rangeshj13/leetcode_tracker)
 
 Turns irregular practice into a daily habit with automated tracking and reminders.
@@ -56,7 +67,7 @@ Turns irregular practice into a daily habit with automated tracking and reminder
 
 **Languages and databases**
 
-![Languages and databases](https://skillicons.dev/icons?i=java,python,js,mysql,mongodb,sqlite)
+![Languages and databases](https://skillicons.dev/icons?i=java,python,js,pytorch,opencv,mysql,mongodb,sqlite)
 
 **Web and tools**
 
